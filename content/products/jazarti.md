@@ -1,5 +1,5 @@
 ---
-slug: jazarti-laxucry
+slug: jazarti-lux
 title: جاظرفی دو طبقه لاکچری
 category: jazarfi
 material: چوب و فلز
