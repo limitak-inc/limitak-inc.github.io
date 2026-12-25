@@ -1,12 +1,13 @@
 ---
-slug: "jaqashqi-13"
-title: "جاقاشقی استیل سوراخدار"
-image: "/images/img_75.jpg"
+slug: jaqashqi-13
+title: جاقاشقی استیل تک قلو
 category: jaqashqi
-material: "استیل"
+material: استیل
 tags:
-  - "رومیزی"
-  - "آویز"
+  - رومیزی
+  - آویز
+image: /images/img_75.jpg
 order: 40
+seo:
+  noindex: false
 ---
-
