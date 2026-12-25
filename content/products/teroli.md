@@ -1,0 +1,12 @@
+---
+slug: teroli
+title: ترولی دو طبقه
+category: stand
+material: چوب و فلز
+image: /images/img-20261220-223355-059.jpg
+model: "602"
+pcs: 1
+seo:
+  title: ترولی. نظم دهنده لیمیتاک
+  noindex: false
+---
