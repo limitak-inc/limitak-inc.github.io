@@ -1,12 +1,15 @@
 ---
-slug: "jaqashqi-11"
-title: "جاقاشقی تک قلو استیل چاپدار"
-image: "/images/img_32.jpg"
-order: 32
+slug: jaqashqi-11
+title: جاقاشقی تک قلو استیل چاپدار
 category: jaqashqi
-material: "استیل"
+material: استیل
 tags:
-  - "تک قلو"
-  - "چاپدار"
+  - تک قلو
+  - چاپدار
+image: /images/img_32.jpg
+model: "201"
+pcs: 40
+order: 32
+seo:
+  noindex: false
 ---
-
