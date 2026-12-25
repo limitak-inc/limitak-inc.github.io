@@ -8,7 +8,7 @@ tags:
 image: /images/img_08.jpg
 model: "306"
 pcs: 24
-order: 35
+order: 36
 seo:
   noindex: false
 ---
