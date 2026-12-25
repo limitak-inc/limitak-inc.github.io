@@ -7,7 +7,7 @@ tags: []
 image: /images/img_11.jpg
 model: "511"
 pcs: 24
-order: 8
+order: 7
 seo:
   noindex: false
 ---
