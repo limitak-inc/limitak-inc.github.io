@@ -1,7 +1,7 @@
 ---
 slug: teroli
 title: ترولی دو طبقه
-category: stand
+category: trolley
 material: چوب و فلز
 tags: []
 image: /images/img-20261220-223355-059.jpg
