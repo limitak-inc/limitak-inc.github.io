@@ -1,5 +1,5 @@
 ---
-slug: setsink-3
+slug: set
 title: ست سینک لاکچری
 category: sinsink
 material: چوب و فلز
