@@ -1,7 +1,7 @@
 ---
 slug: japiazi
 label: جاپیازی
-order: 10
+order: 14
 seo:
   noindex: false
 ---
