@@ -2,10 +2,11 @@
 slug: setsink
 title: ست سینک تک قلو مدل pro
 category: sinsink
-image: /images/img20250122231043115.jpg
+tags: []
+image: /images/img-20261225-144559-013.png
 model: "506"
 pcs: 12
+order: 22
 seo:
   noindex: false
-order: 22
 ---
