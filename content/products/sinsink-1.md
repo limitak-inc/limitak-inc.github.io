@@ -1,14 +1,14 @@
 ---
 slug: sinsink-1
 title: " ست سینک دوقلو مدلpro"
-image: /images/img_21.jpg
+category: sinsink
+material: چوب و فلز
+tags:
+  - دوقلو
+image: /images/img-20261225-144552-737.png
 model: "507"
 pcs: 12
 order: 21
-category: sinsink
-material: فلز
-tags:
-  - دوقلو
 seo:
   noindex: false
 ---
