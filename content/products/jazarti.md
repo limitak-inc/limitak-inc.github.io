@@ -9,5 +9,6 @@ model: "605"
 pcs: 4
 order: 11
 seo:
+  title: "جاظرفی لاکچری لیمیتاک "
   noindex: false
 ---
