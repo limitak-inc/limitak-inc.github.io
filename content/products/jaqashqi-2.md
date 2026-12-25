@@ -2,7 +2,7 @@
 slug: jaqashqi-02
 title: " جاقاشقی تک آویز مدل پرو"
 category: jaqashqi
-material: فلز
+material: چوب و فلز
 tags:
   - آویز
 image: /images/img_08.jpg
