@@ -4,7 +4,7 @@ title: نظم دهنده داخل کابینت
 category: stand
 material: چوب و فلز
 tags: []
-image: /images/file.jpg
+image: /images/chatgpt-image.jpg
 model: "425"
 pcs: 1
 order: 2
