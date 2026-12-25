@@ -1,5 +1,5 @@
 ---
-slug: jaqashqi-2
+slug: jaqashqi-3
 title: " جاقاشقی تک آویز مدل پرو"
 category: jaqashqi
 material: فلز
