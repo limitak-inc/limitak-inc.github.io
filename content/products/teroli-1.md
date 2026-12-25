@@ -1,7 +1,7 @@
 ---
 slug: teroli-3
 title: ترولی ۳ طبقه
-category: stand
+category: trolley
 material: چوب و فلز
 tags: []
 image: /images/img-20261220-223355-495.jpg
