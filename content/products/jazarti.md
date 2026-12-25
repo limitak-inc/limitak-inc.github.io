@@ -10,5 +10,5 @@ pcs: 4
 order: 11
 seo:
   title: "جاظرفی لاکچری لیمیتاک "
-  noindex: false
+  noindex: true
 ---
