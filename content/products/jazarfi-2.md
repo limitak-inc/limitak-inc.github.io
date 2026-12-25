@@ -7,7 +7,7 @@ tags: []
 image: /images/img_13.jpg
 model: "502"
 pcs: 6
-order: 13
+order: 12
 seo:
   noindex: false
 ---
