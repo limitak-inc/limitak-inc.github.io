@@ -1,5 +1,5 @@
 ---
-slug: teroli
+slug: teroli-2
 title: ترولی ۳ طبقه
 category: stand
 material: چوب و فلز
