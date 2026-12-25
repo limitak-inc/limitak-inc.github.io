@@ -1,6 +1,6 @@
 ---
 slug: jalivani-1
-title: جالیوانی رومیزی
+title: جالیوانی رومیزی مدل پرو
 category: jalivani
 material: فلز
 tags:
