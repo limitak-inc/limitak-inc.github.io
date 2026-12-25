@@ -10,5 +10,6 @@ model: "510"
 pcs: 12
 order: 4
 seo:
+  title: جالیوانی لیمیتاک لاکچری
   noindex: false
 ---
