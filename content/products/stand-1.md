@@ -8,7 +8,7 @@ tags:
 image: /images/img_01.jpg
 model: "500"
 pcs: 12
-order: 46
+order: 48
 seo:
   noindex: false
 ---
