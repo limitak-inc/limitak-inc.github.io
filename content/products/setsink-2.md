@@ -1,5 +1,5 @@
 ---
-slug: setsink
+slug: setsink-1
 title: ست سینک تک قلو صبا
 category: sinsink
 material: چوب و فلز
