@@ -1,14 +1,15 @@
 ---
-slug: "jaqashqi-12"
-title: "جاقاشقی تک قلو چوبی مدل صبا"
-image: "/images/img_37.jpg"
+slug: jaqashqi-01
+title: جاقاشقی تک قلو چوبی مدل صبا
+category: jaqashqi
+material: چوب
+tags:
+  - تک قلو
+  - صبا
+image: /images/img_37.jpg
 model: "417"
 pcs: 24
 order: 37
-category: jaqashqi
-material: "چوب"
-tags:
-  - "تک قلو"
-  - "صبا"
+seo:
+  noindex: false
 ---
-
