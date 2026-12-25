@@ -7,7 +7,7 @@ tags: []
 image: /images/img-20261225-145444-655.jpg
 model: "605"
 pcs: 4
-order: 12
+order: 11
 seo:
   noindex: false
 ---
