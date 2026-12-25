@@ -1,8 +1,9 @@
 ---
-slug: nazmdahande-kabinet1
+slug: nazmdahande-kabinet
 title: نظم دهنده داخل کابینت
 category: stand
 material: چوب و فلز
+tags: []
 image: /images/file.jpg
 model: "425"
 pcs: 1
